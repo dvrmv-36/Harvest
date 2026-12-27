@@ -1,0 +1,28 @@
+﻿# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Сборка приложения
+build/
+dist/
+*.spec
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Базы данных
+*.db
+*.sqlite
+*.sqlite3
+
+# Системные файлы
+*.log
+Thumbs.db
+.DS_Store

@@ -1,5 +1,6 @@
 import sys
-from PyQt5.QtWidgets import QApplication, QMainWindow, QTabWidget
+from PyQt5.QtWidgets import QApplication, QMainWindow, QTabWidget, QLabel
+from PyQt5.QtCore import Qt
 from database import init_db
 from input_tab import InputTab
 from chart_tab import ChartTab
@@ -15,6 +16,9 @@ class MainWindow(QMainWindow):
         tabs.addTab(InputTab(), "Ввод данных")
         tabs.addTab(ChartTab(self), "Диаграмма")
         self.setCentralWidget(tabs)
+        self.name_label = QLabel("Разработчик: Долгих Валерия Романовна")
+        self.name_label.setAlignment(Qt.AlignCenter)
+        self.statusBar().addPermanentWidget(self.name_label)
 
 
 if __name__ == "__main__":
